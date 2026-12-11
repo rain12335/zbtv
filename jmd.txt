@@ -1,12 +1,8 @@
 更新日期,#genre#
-2026-12-10,http://183.251.61.207/PLTV/88888888/224/3221225829/index.m3u8
+2026-12-11,http://183.251.61.207/PLTV/88888888/224/3221225829/index.m3u8
 央视频道,#genre#
-CCTV8K,http://107.150.60.122/live/cctv8k.m3u8
-CCTV8K,http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
 卫视频道,#genre#
 数字频道,#genre#
-重温经典,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236436/1/index.m3u8?fmt=ts2hls
-重温经典,http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236436/1/01.m3u8?fmt=ts2hls
 广东频道,#genre#
 江苏频道,#genre#
 福建频道,#genre#
